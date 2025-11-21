@@ -1,0 +1,5 @@
+{
+  "name": "Hostel Mess Extras Manager",
+  "description": "A management dashboard for hostel mess extras allowing admins to track inventory and students to view consumption.",
+  "requestFramePermissions": []
+}
